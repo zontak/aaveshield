@@ -1,0 +1,3 @@
+forge-std/=lib/forge-std/src/
+@aave-v4/=lib/aave-v4/src/
+@openzeppelin/contracts/=lib/aave-v4/src/dependencies/openzeppelin/
