@@ -69,8 +69,6 @@ forge coverage      # 95-100% source coverage
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md)
-- [Security Analysis](docs/SECURITY_ANALYSIS.md)
-- [Grant Proposal](docs/GRANT_PROPOSAL.md)
 - [Module Specs](docs/modules/)
 
 ## License
