@@ -27,6 +27,15 @@ contract ConfigureModules is Script {
 
         vm.startBroadcast();
 
+        // Claim spoke admin and grant full permissions (deployer is both owner and admin)
+        router.claimSpokeAdmin(spokeAddr);
+        router.setSpokeAdminPermissions(spokeAddr, SpokePermissions({
+            canEnableModules: true,
+            canConfigureThresholds: true,
+            canToggleHardMode: true,
+            canSetCustomFees: true
+        }));
+
         // Enable all 8 modules for this spoke
         bytes32[8] memory moduleIds = [
             keccak256("AAVESHIELD_HUB_INVARIANT"),
